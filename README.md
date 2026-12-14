@@ -35,7 +35,12 @@
 </td>
 <td width="40%" align="center" valign="middle">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2500&pause=600&color=A9FEF7&center=true&vCenter=true&multiline=true&width=300&height=120&lines=%24+whoami;sohel%40infra%3A~%24+architect;%24+uptime+--status;99.9%25+and+counting+%E2%9C%85" alt="terminal"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2500&pause=700&color=2F81F7&center=true&vCenter=true&multiline=true&repeat=true&width=300&height=110&lines=%24+whoami;sohel%40infra%3A~%24+architect;%24+uptime+--status;99.9%25+and+counting+%E2%9C%85" alt="terminal"/>
+
+<img src="https://img.shields.io/badge/Experience-10%2B%20Years-2F81F7?style=flat-square&logo=clockify&logoColor=white" alt="Experience"/>
+<img src="https://img.shields.io/badge/Role-IT%20Manager-8957E5?style=flat-square&logo=databricks&logoColor=white" alt="Role"/>
+<img src="https://img.shields.io/badge/Teams-Support%20%7C%20Dev%20%7C%20Analysts-238636?style=flat-square&logo=microsoftteams&logoColor=white" alt="Teams"/>
+<img src="https://img.shields.io/badge/Focus-Infra%20%7C%20DR%20%7C%20AI-DB6D28?style=flat-square&logo=target&logoColor=white" alt="Focus"/>
 
 </td>
 </tr>
